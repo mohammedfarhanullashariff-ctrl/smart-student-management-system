@@ -1,0 +1,46 @@
+body{
+    font-family: Arial;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.container{
+    width:300px;
+    margin:100px auto;
+    padding:20px;
+    background:white;
+    box-shadow:0 0 10px gray;
+}
+
+input,select{
+    width:80%;
+    padding:8px;
+    margin:8px;
+}
+
+input[type=submit]{
+    background:#007bff;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+table{
+    width:80%;
+    margin:auto;
+    background:white;
+    border-collapse:collapse;
+}
+
+table,th,td{
+    border:1px solid black;
+    padding:8px;
+}
+
+.menu a{
+    margin:10px;
+    padding:10px;
+    background:#007bff;
+    color:white;
+    text-decoration:none;
+}
